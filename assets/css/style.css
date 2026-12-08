@@ -246,7 +246,8 @@ img, svg { max-width: 100%; }
 .edu-row .detail { font-size: .94rem; color: var(--muted); margin-top: 2px; }
 @media (max-width: 479px) { .edu-row { grid-template-columns: 1fr; } }
 .honors { display: grid; gap: 10px; }
-@media (min-width: 760px) { .honors { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 760px) { .honors { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) { .honors { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .honor { display: grid; gap: 6px; align-content: start; padding: 18px; border-radius: 14px; background: var(--accent-soft); }
 .honor .yr { color: var(--accent); }
 .honor p { font-size: .96rem; }
